@@ -1,0 +1,545 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Nicer font */
+    background: url("BG.jpg");
+    background-size: cover;
+    backdrop-filter: blur(5px); /* Slightly stronger blur */
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+    background: rgba(255, 255, 255, 0.7); /* Slightly less transparent */
+    padding: 18px; /* More padding */
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar a {
+    margin: 15px 25px;
+    text-decoration: none;
+    color: #6b4f4f; /* Matches the button color */
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #9c7b7b;
+}
+
+/* --- Container and General Styles --- */
+.container {
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.9); /* Less transparent for readability */
+    width: 90%; /* Wider container */
+    max-width: 1200px;
+    margin: 30px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+h1, h2, h3 {
+    text-align: center;
+    color: #5d4037; /* Brown tone for a cozy feel */
+}
+
+.quote {
+    font-style: italic;
+    text-align: center;
+    margin-top: 30px;
+    color: #795548;
+}
+
+/* --- Welcome Page CTA Button --- */
+.cta-button {
+    background: #6b4f4f;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.1s;
+}
+
+.cta-button:hover {
+    background: #8d6e63;
+    transform: translateY(-2px);
+}
+
+/* --- Book Listing and Item Styles --- */
+.book-listing {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center; /* Center books */
+    margin-top: 20px;
+}
+
+.book {
+    border: 1px solid #ccc;
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative; /* Needed for the sticker */
+}
+
+.book:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.book img {
+    width: 100%;
+    height: 250px; /* Taller images for better look */
+    object-fit: cover; /* Ensures images fill the space */
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.book-price {
+    font-weight: bold;
+    color: #d32f2f; /* Red color for price */
+    font-size: 1.2em;
+    margin: 5px 0 10px 0;
+}
+
+.book button {
+    background: #6b4f4f;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.book button:hover {
+    background: #8d6e63;
+}
+
+/* --- Sticker (Interactive/Visual Element) --- */
+.sticker {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: #ffd700; /* Gold/Yellow background */
+    color: #333;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 0.8em;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+    transform: rotate(5deg);
+}
+
+/* --- Genre Page Styles --- */
+.genre-section {
+    margin-bottom: 40px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 20px;
+}
+
+.genre-title {
+    background-color: #f7f7f7;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+    color: #4e342e;
+}
+
+/* --- Cart Page Styles --- */
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px dashed #ccc;
+    padding: 10px 0;
+    font-size: 1.1em;
+}
+
+.cart-item button {
+    background: #d32f2f; /* Red for remove button */
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cart-total {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 2px solid #5d4037;
+    text-align: right;
+}
+
+.checkout-button {
+    background: #4caf50; /* Green for checkout */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.2em;
+    margin-top: 15px;
+    transition: background 0.3s;
+}
+
+.checkout-button:hover {
+    background: #66bb6a;
+}
+/* review cards */
+.review-card {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    animation: slideUp 0.8s ease;
+    transition: transform 0.2s;
+}
+
+.review-card:hover {
+    transform: translateY(-7px);
+}
+
+.reviewer {
+    text-align: right;
+    font-style: italic;
+    color: #6b4f4f;
+}
+
+/* floating stickers */
+.sticker {
+    width: 90px;
+    position: fixed;
+    animation: float 4s ease-in-out infinite;
+    opacity: 0.7;
+}
+
+.sticker:nth-child(1) {
+    left: 20px;
+    bottom: 40px;
+}
+
+.sticker:nth-child(2) {
+    right: 20px;
+    top: 80px;
+}
+
+@keyframes float {
+    0%,100%{ transform: translateY(0);}
+    50%{ transform: translateY(-10px);}
+}
+
+/* slide up animation */
+@keyframes slideUp {
+    from {opacity: 0; transform: translateY(15px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+/* genre cards */
+.genre-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.genre-card {
+    width: 250px;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    animation: slideUp 0.8s ease;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+.genre-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* floating stickers */
+.sticker {
+    width: 90px;
+    position: fixed;
+    animation: float 4s ease-in-out infinite;
+    opacity: 0.7;
+}
+
+.sticker:nth-child(1) {
+    left: 20px;
+    bottom: 40px;
+}
+
+.sticker:nth-child(2) {
+    right: 20px;
+    top: 80px;
+}
+
+/* float animation */
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* slide up animation */
+@keyframes slideUp {
+    from {opacity: 0; transform: translateY(15px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+.genre-card:hover {
+    background: #fff9f9;
+}
+#checkout-btn {
+    padding: 12px 20px;
+    background: #6b4f4f;
+    color: white;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    margin-top: 20px;
+}
+
+#checkout-btn:hover {
+    transform: scale(1.05);
+    background: #523838;
+}
+
+/* hidden by default */
+.hidden {
+    display: none;
+}
+
+#checkout-form {
+    background: white;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+    animation: fadeIn 0.4s ease;
+}
+
+#checkout-form h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 500;
+}
+
+#checkout-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+#checkout-form input, 
+#checkout-form textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+    font-size: 15px;
+    background: #faf8f6;
+}
+
+.submit-btn {
+    background: #6b4f4f;
+    color: white;
+    padding: 12px;
+    border-radius: 20px;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #523838;
+    transform: scale(1.02);
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Global Styles --- */
+body {
+    font-family: sans-serif;
+    background-color: #f0f0f0; /* Very light background to let the cart stand out */
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.hidden {
+    display: none;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px 40px; /* Increased side padding for content */
+    background-color: #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    color: #333; /* Standard dark color */
+    margin-bottom: 30px;
+    font-size: 2.2em;
+    padding-bottom: 10px;
+}
+
+/* --- Navbar (Minimal styling for context) --- */
+.navbar {
+    background-color: #5d4037;
+    overflow: hidden;
+    text-align: center;
+}
+.navbar a {
+    display: inline-block;
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+/* --- Cart Table Layout (Core changes for the image look) --- */
+#cart-view {
+    border: 1px solid #ddd; /* Light border around the whole cart area */
+    border-radius: 4px;
+    overflow: hidden; /* Ensures borders look clean */
+}
+
+#cart-box 
+    /* No border needed here, as the rows will provide separation */
+
+
+.cart-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10px;
+    /* Use a background color for alternate rows or slight shading if needed */
+    background-color: #fff; 
+}
+
+/* Define column widths/flex-basis */
+.item-name { flex-basis: 50%; padding-left: 10px; font-weight: 500; }
+.item-price { flex-basis: 20%; text-align: center; font-weight: 500; }
+.item-action { flex-basis: 30%; text-align: right; padding-right: 10px; }
+
+
+/* Header Styling */
+.cart-row.header {
+    font-weight: bold;
+    color: #333;
+    font-size: 1em;
+    /* Header background to distinguish it */
+    background-color: #f9f9f9; 
+    border-bottom: 1px solid #ddd;
+}
+
+/* Item Row Separator */
+.cart-row.item {
+    border-bottom: 1px solid #eee; /* Light line between items */
+}
+.cart-row.item:last-of-type {
+    border-bottom: none;
+}
+
+/* --- Remove Button (Small red button) --- */
+.remove-btn {
+    background-color: #e74c3c; /* Bright red */
+    color: white;
+    border: none;
+    padding: 6px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.remove-btn:hover {
+    background-color: #c0392b; /* Darker red on hover */
+}
+
+/* --- Cart Summary (Total & Checkout) --- */
+#cart-summary {
+    display: flex;
+    justify-content: space-between; /* Pushes Total to the left and Button to the right */
+    align-items: center;
+    padding: 20px 10px;
+    margin-top: 0;
+    /* Separator line above summary */
+    border-top: 1px solid #ddd; 
+}
+
+.total-text {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+    margin: 0; /* Remove default paragraph margin */
+}
+
+.total-amount {
+    color: #5d4037; /* Optional: Keep a hint of the coffee color for the price */
+}
+
+/* --- Proceed to Checkout Button (Large Green Button) --- */
+.checkout-btn {
+    /* Target color from the image: a standard, clean green */
+    background-color: #4CAF50; 
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.2s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.checkout-btn:hover {
+    background-color: #45a049; /* Slightly darker green on hover */
+}
+
+/* --- Quote --- */
+.quote {
+    text-align: center;
+    margin-top: 20px;
+    font-style: italic;
+    color: #888;
+    font-size: 0.9em;
+}
+
+/* --- Checkout Form (Styling for when it appears) --- */
+#checkout-form {
+    padding: 20px;
+    border: 1px dashed #ccc;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+/* ... rest of checkout form styles ... */

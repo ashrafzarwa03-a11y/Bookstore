@@ -1,0 +1,201 @@
+body{
+    font-family: Arial;
+    background:url(BG.jpg);
+    background-size: cover;
+    backdrop-filter: blur(2px);
+    text-align:center;
+    color:#333;
+    /* --- Global Styles --- */
+
+    font-family: sans-serif;
+    background-color: #f4f4f4; /* Light gray background */
+    color: #333;
+    margin: 0;
+    padding: 0;
+
+
+.hidden {
+    display: none;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff; /* White container background */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    color: #5d4037; /* Darker brown/coffee color for heading */
+    margin-bottom: 30px;
+}
+
+/* --- Navbar --- */
+.navbar {
+    background-color: #5d4037;
+    overflow: hidden;
+    text-align: center;
+}
+
+.navbar a {
+    display: inline-block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.navbar a:hover {
+    background-color: #795548; /* Lighter brown on hover */
+}
+
+/* --- Cart Table Layout (using Flexbox) --- */
+#cart-box {
+    border-top: 2px solid #ccc;
+}
+
+.cart-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Define column widths */
+.item-name { flex: 3; padding-left: 10px; }
+.item-price { flex: 1; text-align: right; }
+.item-action { flex: 1; text-align: right; padding-right: 10px; }
+
+
+/* Header Styling */
+.cart-row.header {
+    font-weight: bold;
+    color: #5d4037;
+    font-size: 1.1em;
+    border-bottom: 2px solid #ccc;
+}
+
+/* Item Row Styling */
+.cart-row.item:last-of-type {
+    border-bottom: none; /* Remove bottom border for the last item */
+}
+
+/* --- Cart Buttons --- */
+.remove-btn {
+    background-color: #e57373; /* Light red/coral */
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.2s;
+}
+
+.remove-btn:hover {
+    background-color: #ef5350; /* Darker red on hover */
+}
+
+/* --- Cart Summary (Total & Checkout) --- */
+#cart-summary {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Align contents to the right */
+    padding-top: 20px;
+    margin-top: 20px;
+    border-top: 2px solid #ccc;
+}
+
+.total-text {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.total-amount {
+    color: #5d4037;
+}
+
+.checkout-btn {
+    background-color: #66bb6a; /* Green color from image */
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.checkout-btn:hover {
+    background-color: #4caf50; /* Darker green on hover */
+}
+
+/* --- Quote --- */
+.quote {
+    text-align: center;
+    margin-top: 40px;
+    font-style: italic;
+    color: #888;
+}
+
+/* --- Checkout Form --- */
+#checkout-form {
+    padding: 20px;
+    border: 1px dashed #ccc;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+#checkout-form h2 {
+    text-align: center;
+    color: #5d4037;
+}
+
+#checkout-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+#checkout-form label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #5d4037;
+}
+
+#checkout-form input[type="text"], 
+#checkout-form textarea {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+#checkout-form textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    margin-top: 25px;
+    background-color: #5d4037;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: #795548;
+}
+}

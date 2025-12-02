@@ -1,0 +1,16 @@
+body{
+    font-family: Arial;
+    background:url(images/bg.jpg);
+    background-size: cover;
+    backdrop-filter: blur(2px);
+    text-align:center;
+    color:#333;
+}
+
+.review{
+    background:#fff;
+    width:60%;
+    margin:10px auto;
+    padding:10px;
+    border-radius:10px;
+}

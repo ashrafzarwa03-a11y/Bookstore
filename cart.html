@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Cart - Peaceful Pages</title>
+    <link rel="stylesheet" href="cart.css">
+ <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body onload="loadCart()">
+
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="genres.html">Genres</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html">Cart</a>
+</div>
+
+<div class="container">
+    <h1>Your Cart 🛒</h1>
+    
+        <div id="cart-view">
+        
+                <div id="cart-box">
+                        <div class="cart-row header">
+                <div class="item-name">Item</div>
+                <div class="item-price">Price</div>
+                <div class="item-action">Action</div>
+            </div>
+            
+                        <div class="cart-row item">
+                <div class="item-name">📖 Sanctuary of Secrets</div>
+                <div class="item-price">$9.50</div>
+                <div class="item-action"><button class="remove-btn">Remove</button></div>
+            </div>
+            
+                        <div class="cart-row item">
+                <div class="item-name">📖 Diary of a Wimpy Kid</div>
+                <div class="item-price">$7.75</div>
+                <div class="item-action"><button class="remove-btn">Remove</button></div>
+            </div>
+
+
+                <div id="cart-summary">
+            <p class="total-text">Total: <span class="total-amount">$25.00</span></p>
+            <button onclick="showCheckout()" class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+
+        <div id="checkout-form" class="hidden">
+        <h2>Complete Your Order ☕📚</h2>
+
+        <form onsubmit="placeOrder(event)">
+            <label>Name:</label>
+            <input type="text" id="cust-name" required>
+
+            <label>Phone:</label>
+            <input type="text" id="cust-phone" required>
+
+            <label>Address:</label>
+            <textarea id="cust-address" required></textarea>
+
+            <button type="submit" class="submit-btn">Place Order</button>
+        </form>
+        <img src="stickers/cup.png" class="sticker">
+    </div>
+
+    <p class="quote">"A book a day keeps reality away."</p>
+</div>
+
+</body>
+</html>

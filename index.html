@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home - Peaceful Pages</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <p class="quote" id="q" onmouseover="randomQuote()">Hover for a quote ✨</p>
+
+<div class="navbar">
+
+    <a href="index.html">Home</a> 
+    <a href="genres.html">Genres</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html">Cart</a>
+
+</div>
+
+<div class="container">
+    <h1>Featured Books ✨</h1>
+
+    <div class="book-listing">
+        
+        <div class="book">
+            <img src="Among the Silent Pines.png" alt="Among the Silent Pines">
+            <h3>Among the Silent Pines</h3>
+            <p class="book-price">$12.99</p>
+            <button onclick="addToCart('Among the Silent Pines')">Add to Cart</button>
+        </div>
+
+        <div class="book">
+            <img src="Sanctuary of Secrets.png" alt="Sanctuary of Secrets">
+            <h3>Sanctuary of Secrets</h3>
+            <p class="book-price">$9.50</p>
+            <button onclick="addToCart('Sanctuary of Secrets')">Add to Cart</button>
+        </div>
+
+         <div class="book">
+            <img src="Diary of a Wimpy Kid.png" alt="Diary of a Wimpy Kid">
+            <h3>Diary of a Wimpy Kid</h3>
+            <p class="book-price">$7.75</p>
+            <button onclick="addToCart('Diary of a Wimpy Kid')">Add to Cart</button>
+        </div>
+
+         <div class="book special-edition">
+             <img src="The Kite Runner.jpg" alt="Project Hail Mary">
+            <h3>The Kite Runner</h3>
+            <p class="book-price">$13.99</p>
+            <p class="sticker">🚀 Staff Pick!</p>
+            <button onclick="addToCart('The Kite Runner')">Add to Cart</button>
+        </div>
+        
+    </div>
+
+    <p class="quote">"Books are the quietest and most constant of friends."</p>
+
+</div>
+</body>
+</html>
